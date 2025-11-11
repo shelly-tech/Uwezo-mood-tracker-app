@@ -1,0 +1,5 @@
+{
+  "name": "UWEZO App",
+  "description": "A responsive web app that allows users to log their mood and stress levels daily. The app analyzes the input using AI to provide personalized emotional feedback and coping suggestions, and includes a dashboard to visualize trends over time.",
+  "requestFramePermissions": []
+}
