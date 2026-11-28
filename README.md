@@ -1,20 +1,26 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Uwezo Mood Tracker App 💚
 
-# Run and deploy your AI Studio app
+> Uwezo means "power" / "ability" in Swahili.
+> I built Uwezo to give employees a simple, safe way to track how they feel at work — so companies can support wellbeing before burnout happens.
 
-This contains everything you need to run your app locally.
+Many employees in Kenya don't speak up when they are stressed or overwhelmed. Uwezo makes it easy to check in with your mood in less than 30 seconds.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1cZlyeTYTwWR5CoqX0sjzCsnsfcuDd9B_
+## ✨ What It Does
+- Daily mood check-in — Happy, Okay, Stressed, Tired, Burnt Out
+- Anonymous feedback — Employees can share how they feel without fear
+- Mood trends over time — See how mood changes across the week / month
+- Simple dashboard for HR / managers to spot when the team is struggling
+- Export / save mood data for reports
 
-## Run Locally
+## 🛠️ Built With
+- Python
+- Djagon
+- JSON
+- HTML / CSS for the interface
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🚀 How To Run It
+```bash
+git clone https://github.com/shelly-tech/uwezo-mood-tracker-app.git
+cd uwezo-mood-tracker-app
+pip install -r requirements.txt
+python app.py
